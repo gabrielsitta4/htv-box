@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings">Configurações</string>
+    <string name="offline">Sem internet</string>
+    <string name="open_failed">Não foi possível abrir %1$s</string>
+    <string name="date_pattern">EEEE, d \'de\' MMMM</string>
+</resources>

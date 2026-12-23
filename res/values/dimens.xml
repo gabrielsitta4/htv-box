@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_width">530dp</dimen>
+    <dimen name="card_height">298dp</dimen>
+    <dimen name="card_top">125dp</dimen>
+    <dimen name="card_title_top">446dp</dimen>
+</resources>

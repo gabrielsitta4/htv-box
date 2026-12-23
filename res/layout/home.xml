@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipChildren="false" android:clipToPadding="false">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="38dp"
+        android:layout_marginTop="36dp" android:layout_marginStart="48dp" android:layout_marginEnd="48dp"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/clock"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="#FFFFFF" android:textSize="24sp"/>
+        <TextView android:id="@+id/date"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:textColor="#9EFFFFFF" android:textSize="15sp"/>
+        <LinearLayout android:id="@+id/offline"
+            android:layout_width="wrap_content" android:layout_height="30dp"
+            android:layout_marginStart="14dp"
+            android:paddingStart="13dp" android:paddingEnd="13dp"
+            android:background="@drawable/warn"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:visibility="gone">
+            <ImageView
+                android:layout_width="16dp" android:layout_height="16dp"
+                android:src="@drawable/ic_wifi_off"/>
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@string/offline"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="#FFC04D" android:textSize="14sp"/>
+        </LinearLayout>
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+        <TextView android:id="@+id/btnApps"
+            android:layout_width="wrap_content" android:layout_height="36dp"
+            android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:gravity="center"
+            android:background="@drawable/pill"
+            android:focusable="true" android:clickable="true"
+            android:nextFocusDown="@+id/btnBrasilTV"
+            android:text="@string/apps"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/pill_text" android:textSize="16sp"/>
+        <TextView android:id="@+id/btnSettings"
+            android:layout_width="wrap_content" android:layout_height="36dp"
+            android:layout_marginStart="14dp"
+            android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:gravity="center"
+            android:background="@drawable/pill"
+            android:focusable="true" android:clickable="true"
+            android:nextFocusDown="@+id/btnBrasilTV"
+            android:text="@string/settings"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/pill_text" android:textSize="16sp"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/btnBrasilTV"
+        android:layout_width="@dimen/card_width" android:layout_height="@dimen/card_height"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="@dimen/card_top"
+        android:src="@drawable/card_art"
+        android:scaleType="centerCrop"
+        android:background="@drawable/card_shape"
+        android:foreground="@drawable/card_focus"
+        android:focusable="true" android:clickable="true"
+        android:nextFocusUp="@+id/btnApps"
+        android:stateListAnimator="@animator/focus_scale"/>
+    <TextView
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="@dimen/card_title_top"
+        android:text="@string/brasil_tv"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="#FFFFFF" android:textSize="30sp"/>
+</FrameLayout>
