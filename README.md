@@ -16,7 +16,7 @@ This repository has only the launcher. Brasil TV is a third-party app and is not
 
 ## Security warning
 
-The firmware of these boxes ships with a backdoor that cannot be removed without root. Keep the box on an isolated or guest network, and do not open port 8765 to the internet: it has no password.
+The firmware of these boxes ships with a backdoor that cannot be removed without root. Keep the box on an isolated or guest network, and do not open port 8765 to the internet, because it has no password.
 
 ## Install
 
@@ -25,7 +25,7 @@ The firmware of these boxes ships with a backdoor that cannot be removed without
 3. Download the APK from [Releases](https://github.com/gabrielsitta4/htv-box/releases) and put it in `dist/`.
 4. Read `scripts/apply.sh`, run `scripts/apply.sh BOX_IP` and reboot the box.
 
-`apply.sh` does more than install the launcher: it disables the factory launcher and other preinstalled apps, uninstalls a few (Speedtest, ES File Explorer, YouCine TV, Activity Launcher), and turns off animations, location and the screensaver. Edit the lists at the top if you use any of them.
+`apply.sh` does more than install the launcher. It disables the factory launcher and other preinstalled apps, uninstalls a few (Speedtest, ES File Explorer, YouCine TV, Activity Launcher), and turns off animations, location and the screensaver. Edit the lists at the top if you use any of them.
 
 To install or update only the launcher:
 
@@ -45,7 +45,7 @@ openssl rand -hex 24 > storepass
 keytool -genkeypair -keystore key.jks -storepass:file storepass -alias k -keyalg RSA -keysize 2048 -validity 10000 -dname CN=launcher
 ```
 
-Then run `scripts/build.sh`. The signed APK goes to `dist/`. An APK signed with your key cannot update one signed with another key: uninstall the old one first.
+Then run `scripts/build.sh`. The signed APK goes to `dist/`. An APK signed with your key cannot update one signed with another key, so uninstall the old one first.
 
 To use your own card art, put a 1120x630 PNG in `local-res/drawable-nodpi/card_art.png`. That folder stays out of git.
 
